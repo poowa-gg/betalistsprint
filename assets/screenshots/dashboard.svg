@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 760" width="1270" height="760">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6"/>
+      <stop offset="100%" style="stop-color:#0d9488"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1270" height="760" fill="url(#bgGrad2)"/>
+  
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="250" height="760" fill="#0f172a"/>
+  <rect x="249" y="0" width="1" height="760" fill="#334155"/>
+  
+  <!-- Sidebar Logo -->
+  <text x="125" y="50" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#14b8a6" text-anchor="middle">🌍 Climatovate</text>
+  
+  <!-- Sidebar Menu Items -->
+  <rect x="15" y="90" width="220" height="45" rx="8" fill="#14b8a6" opacity="0.2"/>
+  <text x="60" y="118" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">📊 Dashboard</text>
+  
+  <text x="60" y="168" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">🌊 Flood Alerts</text>
+  <text x="60" y="218" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">🗺️ Risk Maps</text>
+  <text x="60" y="268" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">♻️ Waste Tracker</text>
+  <text x="60" y="318" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">📈 Analytics</text>
+  <text x="60" y="368" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">⚙️ Settings</text>
+  
+  <!-- Main Content Area -->
+  <!-- Header -->
+  <text x="290" y="50" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">Welcome, Farmer Musa 👋</text>
+  <text x="290" y="80" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Here's your climate intelligence overview for today</text>
+  
+  <!-- Stats Cards Row -->
+  <!-- Card 1 -->
+  <rect x="290" y="110" width="220" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="310" y="145" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">FLOOD RISK LEVEL</text>
+  <text x="310" y="185" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#f59e0b">Medium</text>
+  <text x="310" y="210" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">↑ 15% from yesterday</text>
+  
+  <!-- Card 2 -->
+  <rect x="530" y="110" width="220" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="550" y="145" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">RAINFALL FORECAST</text>
+  <text x="550" y="185" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#3b82f6">45mm</text>
+  <text x="550" y="210" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">Expected next 48hrs</text>
+  
+  <!-- Card 3 -->
+  <rect x="770" y="110" width="220" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="790" y="145" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">WASTE CONVERTED</text>
+  <text x="790" y="185" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#22c55e">2.4t</text>
+  <text x="790" y="210" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">This month • ₦45,000</text>
+  
+  <!-- Card 4 -->
+  <rect x="1010" y="110" width="220" height="120" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="1030" y="145" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">ACTIVE ALERTS</text>
+  <text x="1030" y="185" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#ef4444">3</text>
+  <text x="1030" y="210" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">Requires attention</text>
+  
+  <!-- Chart Area -->
+  <rect x="290" y="260" width="460" height="280" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="310" y="295" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">7-Day Rainfall Forecast</text>
+  
+  <!-- Simple bar chart -->
+  <rect x="330" y="450" width="40" height="60" rx="4" fill="#3b82f6"/>
+  <rect x="390" y="420" width="40" height="90" rx="4" fill="#3b82f6"/>
+  <rect x="450" y="380" width="40" height="130" rx="4" fill="#14b8a6"/>
+  <rect x="510" y="350" width="40" height="160" rx="4" fill="#f59e0b"/>
+  <rect x="570" y="390" width="40" height="120" rx="4" fill="#3b82f6"/>
+  <rect x="630" y="430" width="40" height="80" rx="4" fill="#3b82f6"/>
+  <rect x="690" y="460" width="40" height="50" rx="4" fill="#3b82f6"/>
+  
+  <!-- Chart labels -->
+  <text x="350" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Mon</text>
+  <text x="410" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Tue</text>
+  <text x="470" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Wed</text>
+  <text x="530" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Thu</text>
+  <text x="590" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Fri</text>
+  <text x="650" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Sat</text>
+  <text x="710" y="500" font-family="Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Sun</text>
+  
+  <!-- Recent Alerts Panel -->
+  <rect x="770" y="260" width="460" height="280" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="790" y="295" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Recent Alerts</text>
+  
+  <!-- Alert Items -->
+  <rect x="790" y="320" width="420" height="60" rx="8" fill="#ef4444" opacity="0.1"/>
+  <circle cx="815" cy="350" r="8" fill="#ef4444"/>
+  <text x="835" y="345" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">High Flood Risk - Karshi Region</text>
+  <text x="835" y="365" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">2 hours ago • Take immediate precautions</text>
+  
+  <rect x="790" y="395" width="420" height="60" rx="8" fill="#f59e0b" opacity="0.1"/>
+  <circle cx="815" cy="425" r="8" fill="#f59e0b"/>
+  <text x="835" y="420" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Heavy Rainfall Expected</text>
+  <text x="835" y="440" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">5 hours ago • 45mm expected Thursday</text>
+  
+  <rect x="790" y="470" width="420" height="60" rx="8" fill="#22c55e" opacity="0.1"/>
+  <circle cx="815" cy="500" r="8" fill="#22c55e"/>
+  <text x="835" y="495" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Waste Collection Scheduled</text>
+  <text x="835" y="515" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">Tomorrow • 500kg ready for pickup</text>
+  
+  <!-- Bottom Status Bar -->
+  <rect x="290" y="560" width="940" height="60" rx="12" fill="#14b8a6" opacity="0.1" stroke="#14b8a6" stroke-opacity="0.3"/>
+  <text x="320" y="595" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">🛰️ NiMet Data: Last synced 5 minutes ago • Next update in 25 minutes</text>
+</svg>

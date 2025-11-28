@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 760" width="1270" height="760">
+  <defs>
+    <linearGradient id="bgGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="phoneFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#374151"/>
+      <stop offset="100%" style="stop-color:#1f2937"/>
+    </linearGradient>
+    <linearGradient id="btnGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#14b8a6"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <filter id="phoneShadow" x="-30%" y="-10%" width="160%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="40" flood-opacity="0.5"/>
+    </filter>
+    <clipPath id="screenClip">
+      <rect x="510" y="85" width="250" height="540" rx="5"/>
+    </clipPath>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1270" height="760" fill="url(#bgGrad4)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="200" cy="380" r="300" fill="#14b8a6" opacity="0.05"/>
+  <circle cx="1070" cy="380" r="300" fill="#3b82f6" opacity="0.05"/>
+  
+  <!-- iPhone Frame -->
+  <rect x="485" y="50" width="300" height="620" rx="45" fill="url(#phoneFrame)" filter="url(#phoneShadow)"/>
+  
+  <!-- Phone inner bezel -->
+  <rect x="495" y="60" width="280" height="600" rx="40" fill="#1a1a1a"/>
+  
+  <!-- Screen -->
+  <rect x="505" y="80" width="260" height="550" rx="8" fill="#0f172a"/>
+  
+  <!-- Dynamic Island / Notch -->
+  <rect x="590" y="90" width="90" height="28" rx="14" fill="#000000"/>
+  
+  <!-- Status Bar -->
+  <text x="525" y="105" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">9:41</text>
+  <text x="720" y="105" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">📶 🔋</text>
+  
+  <!-- App Content -->
+  <g clip-path="url(#screenClip)">
+    <!-- Header -->
+    <rect x="510" y="125" width="250" height="60" fill="#14b8a6" opacity="0.1"/>
+    <text x="525" y="155" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">🌍 Climatovate</text>
+    <circle cx="730" cy="150" r="15" fill="#1e293b"/>
+    <text x="730" y="155" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle">👤</text>
+    
+    <!-- Welcome -->
+    <text x="525" y="210" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Hi, Farmer Musa 👋</text>
+    <text x="525" y="230" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">Your daily climate briefing</text>
+    
+    <!-- Alert Card -->
+    <rect x="520" y="250" width="230" height="70" rx="10" fill="#ef4444" opacity="0.15" stroke="#ef4444" stroke-opacity="0.3"/>
+    <text x="535" y="275" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ef4444">⚠️ FLOOD ALERT</text>
+    <text x="535" y="295" font-family="Arial, sans-serif" font-size="10" fill="#ffffff">High risk in Karshi region</text>
+    <text x="535" y="310" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">Tap for details →</text>
+    
+    <!-- Weather Card -->
+    <rect x="520" y="335" width="110" height="90" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="535" y="360" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">RAINFALL</text>
+    <text x="535" y="390" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#3b82f6">45mm</text>
+    <text x="535" y="410" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">Next 48hrs</text>
+    
+    <!-- Risk Card -->
+    <rect x="640" y="335" width="110" height="90" rx="10" fill="#1e293b" stroke="#334155"/>
+    <text x="655" y="360" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">RISK LEVEL</text>
+    <text x="655" y="390" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#f59e0b">Medium</text>
+    <text x="655" y="410" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">↑ 15% today</text>
+    
+    <!-- Quick Actions -->
+    <text x="525" y="455" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff">Quick Actions</text>
+    
+    <rect x="520" y="470" width="72" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="556" y="495" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">🗺️</text>
+    <text x="556" y="515" font-family="Arial, sans-serif" font-size="8" fill="#94a3b8" text-anchor="middle">Maps</text>
+    
+    <rect x="599" y="470" width="72" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="635" y="495" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">♻️</text>
+    <text x="635" y="515" font-family="Arial, sans-serif" font-size="8" fill="#94a3b8" text-anchor="middle">Waste</text>
+    
+    <rect x="678" y="470" width="72" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="714" y="495" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" text-anchor="middle">📊</text>
+    <text x="714" y="515" font-family="Arial, sans-serif" font-size="8" fill="#94a3b8" text-anchor="middle">Analytics</text>
+    
+    <!-- Waste Earnings -->
+    <rect x="520" y="545" width="230" height="55" rx="10" fill="#22c55e" opacity="0.1" stroke="#22c55e" stroke-opacity="0.3"/>
+    <text x="535" y="570" font-family="Arial, sans-serif" font-size="10" fill="#22c55e">💰 Waste Earnings This Month</text>
+    <text x="535" y="590" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">₦45,000</text>
+    <text x="650" y="590" font-family="Arial, sans-serif" font-size="10" fill="#94a3b8">from 2.4 tonnes</text>
+  </g>
+  
+  <!-- Bottom Navigation Bar -->
+  <rect x="510" y="600" width="250" height="25" fill="#0f172a"/>
+  <rect x="600" y="615" width="70" height="5" rx="2" fill="#ffffff"/>
+  
+  <!-- Home Indicator -->
+  <rect x="600" y="618" width="70" height="4" rx="2" fill="#ffffff" opacity="0.5"/>
+  
+  <!-- Feature Labels on sides -->
+  <text x="200" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">📱 Mobile-First</text>
+  <text x="200" y="230" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Access anywhere, anytime</text>
+  
+  <text x="200" y="320" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ Real-time alerts</text>
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ Offline support</text>
+  <text x="200" y="380" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ SMS fallback</text>
+  <text x="200" y="410" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ Low data mode</text>
+  
+  <text x="870" y="200" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#ffffff">🌍 Built for Africa</text>
+  <text x="870" y="230" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Designed for local needs</text>
+  
+  <text x="870" y="320" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ NiMet integration</text>
+  <text x="870" y="350" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ Local languages</text>
+  <text x="870" y="380" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ Naira currency</text>
+  <text x="870" y="410" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">✓ USSD support</text>
+</svg>

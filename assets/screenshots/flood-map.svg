@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1270 760" width="1270" height="760">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e293b"/>
+    </linearGradient>
+    <radialGradient id="highRisk" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ef4444;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#ef4444;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="medRisk" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:0.6"/>
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="lowRisk" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1270" height="760" fill="url(#bgGrad3)"/>
+  
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="250" height="760" fill="#0f172a"/>
+  <rect x="249" y="0" width="1" height="760" fill="#334155"/>
+  
+  <!-- Sidebar Logo -->
+  <text x="125" y="50" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#14b8a6" text-anchor="middle">🌍 Climatovate</text>
+  
+  <!-- Sidebar Menu -->
+  <text x="60" y="118" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">📊 Dashboard</text>
+  <text x="60" y="168" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">🌊 Flood Alerts</text>
+  
+  <rect x="15" y="185" width="220" height="45" rx="8" fill="#14b8a6" opacity="0.2"/>
+  <text x="60" y="213" font-family="Arial, sans-serif" font-size="14" fill="#14b8a6">🗺️ Risk Maps</text>
+  
+  <text x="60" y="263" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">♻️ Waste Tracker</text>
+  <text x="60" y="313" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">📈 Analytics</text>
+  
+  <!-- Legend -->
+  <text x="30" y="450" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Risk Legend</text>
+  <circle cx="45" cy="480" r="8" fill="#ef4444"/>
+  <text x="65" y="485" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">High Risk</text>
+  <circle cx="45" cy="510" r="8" fill="#f59e0b"/>
+  <text x="65" y="515" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">Medium Risk</text>
+  <circle cx="45" cy="540" r="8" fill="#22c55e"/>
+  <text x="65" y="545" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">Low Risk</text>
+  
+  <!-- Main Map Area -->
+  <text x="290" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">Flood Risk Heat Map - Nigeria</text>
+  <text x="290" y="75" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8">Real-time flood risk analysis powered by NiMet satellite data</text>
+  
+  <!-- Map Container -->
+  <rect x="290" y="100" width="700" height="550" rx="12" fill="#1a2744" stroke="#334155"/>
+  
+  <!-- Simplified Nigeria Map Shape -->
+  <path d="M400,200 L480,180 L560,170 L640,175 L720,200 L780,250 L820,320 L830,400 L810,480 L760,540 L680,580 L580,590 L480,570 L400,520 L350,450 L340,380 L350,300 L380,240 Z" 
+        fill="#2d4a3e" stroke="#3d6a5e" stroke-width="2"/>
+  
+  <!-- State boundaries (simplified) -->
+  <path d="M500,250 L580,280 L560,350 L490,340 Z" fill="none" stroke="#3d6a5e" stroke-width="1"/>
+  <path d="M580,280 L680,300 L670,380 L560,350 Z" fill="none" stroke="#3d6a5e" stroke-width="1"/>
+  <path d="M560,350 L670,380 L650,460 L540,440 Z" fill="none" stroke="#3d6a5e" stroke-width="1"/>
+  
+  <!-- High Risk Zones (Abuja/Karshi area) -->
+  <ellipse cx="580" cy="340" rx="80" ry="60" fill="url(#highRisk)"/>
+  <ellipse cx="620" cy="380" rx="60" ry="50" fill="url(#highRisk)"/>
+  
+  <!-- Medium Risk Zones -->
+  <ellipse cx="480" cy="300" rx="50" ry="40" fill="url(#medRisk)"/>
+  <ellipse cx="700" cy="420" rx="55" ry="45" fill="url(#medRisk)"/>
+  <ellipse cx="520" cy="450" rx="45" ry="35" fill="url(#medRisk)"/>
+  
+  <!-- Low Risk Zones -->
+  <ellipse cx="420" cy="400" rx="40" ry="35" fill="url(#lowRisk)"/>
+  <ellipse cx="750" cy="320" rx="35" ry="30" fill="url(#lowRisk)"/>
+  
+  <!-- City Markers -->
+  <circle cx="580" cy="340" r="6" fill="#ffffff" stroke="#ef4444" stroke-width="3"/>
+  <text x="595" y="335" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">Abuja</text>
+  
+  <circle cx="620" cy="390" r="5" fill="#ffffff" stroke="#ef4444" stroke-width="2"/>
+  <text x="635" y="395" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">Karshi</text>
+  
+  <circle cx="700" cy="450" r="5" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+  <text x="715" y="455" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">Lafia</text>
+  
+  <circle cx="450" cy="280" r="5" fill="#ffffff" stroke="#22c55e" stroke-width="2"/>
+  <text x="465" y="285" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">Kaduna</text>
+  
+  <!-- Info Panel -->
+  <rect x="1010" y="100" width="230" height="550" rx="12" fill="#1e293b" stroke="#334155"/>
+  
+  <text x="1030" y="135" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Selected Region</text>
+  
+  <rect x="1025" y="155" width="200" height="80" rx="8" fill="#ef4444" opacity="0.15"/>
+  <text x="1040" y="180" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ef4444">⚠️ HIGH RISK</text>
+  <text x="1040" y="200" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Abuja / Karshi</text>
+  <text x="1040" y="220" font-family="Arial, sans-serif" font-size="12" fill="#94a3b8">FCT, Nigeria</text>
+  
+  <text x="1030" y="265" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#94a3b8">RISK FACTORS</text>
+  
+  <text x="1040" y="295" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">💧 Rainfall: 85mm expected</text>
+  <text x="1040" y="320" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">📊 Soil Saturation: 78%</text>
+  <text x="1040" y="345" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">🌊 River Level: +2.3m</text>
+  <text x="1040" y="370" font-family="Arial, sans-serif" font-size="12" fill="#ffffff">⏰ Peak Risk: 48-72 hrs</text>
+  
+  <text x="1030" y="415" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#94a3b8">RECOMMENDATIONS</text>
+  
+  <text x="1040" y="445" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">• Move livestock to higher ground</text>
+  <text x="1040" y="470" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">• Harvest ready crops immediately</text>
+  <text x="1040" y="495" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">• Clear drainage channels</text>
+  <text x="1040" y="520" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">• Prepare emergency supplies</text>
+  
+  <!-- Alert Button -->
+  <rect x="1025" y="560" width="200" height="45" rx="22" fill="#ef4444"/>
+  <text x="1125" y="588" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">🔔 Set Alert</text>
+  
+  <!-- Map Controls -->
+  <rect x="920" y="120" width="50" height="100" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="945" y="150" font-family="Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle">+</text>
+  <line x1="930" y1="170" x2="960" y2="170" stroke="#334155"/>
+  <text x="945" y="200" font-family="Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle">−</text>
+  
+  <!-- Timestamp -->
+  <text x="310" y="630" font-family="Arial, sans-serif" font-size="11" fill="#64748b">Last updated: Nov 28, 2025 • 14:32 WAT • Source: NiMet Satellite Data</text>
+</svg>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climatovate - AI Climate Intelligence for African Farmers</title>
+    <meta name="description" content="Predict floods, turn waste into profit with NiMet-powered forecasts. Join the beta waitlist now.">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID', {
+            'campaign_source': new URLSearchParams(window.location.search).get('source') || 'direct'
+        });
+    </script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        teal: { 500: '#14b8a6', 600: '#0d9488' },
+                        blue: { 500: '#3b82f6', 600: '#2563eb' }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Typeform Embed -->
+    <script src="//embed.typeform.com/next/embed.js"></script>
+    
+    <style>
+        #particles-js {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        
+        .gradient-btn {
+            background: linear-gradient(135deg, #14b8a6 0%, #3b82f6 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .gradient-btn:hover {
+            background: linear-gradient(135deg, #0d9488 0%, #2563eb 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 40px rgba(20, 184, 166, 0.3);
+        }
+        
+        .carousel-container {
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .carousel-track {
+            display: flex;
+            animation: scroll 30s linear infinite;
+        }
+        
+        .carousel-track:hover {
+            animation-play-state: paused;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        .screenshot-card {
+            flex-shrink: 0;
+            width: 400px;
+            margin: 0 16px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            background: #1e293b;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .device-frame {
+            background: linear-gradient(180deg, #374151 0%, #1f2937 100%);
+            padding: 8px 8px 0 8px;
+            border-radius: 16px 16px 0 0;
+        }
+        
+        .device-dots {
+            display: flex;
+            gap: 6px;
+            padding: 8px;
+        }
+        
+        .device-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        
+        .typeform-container {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 24px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .screenshot-card {
+                width: 300px;
+            }
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Main Content -->
+    <main class="relative z-10">
+        <!-- Hero Section -->
+        <section class="container mx-auto px-4 pt-12 pb-8 md:pt-20 md:pb-12">
+            <!-- Logo -->
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-teal-400">🌍 Climatovate</h2>
+            </div>
+            
+            <!-- Hero Content -->
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    AI Climate Intelligence for <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-500">African Farmers</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                    Predict floods, turn waste into profit with NiMet-powered forecasts. Beta access now.
+                </p>
+            </div>
+            
+            <!-- Loom Video -->
+            <div class="max-w-3xl mx-auto mb-12">
+                <div class="rounded-xl overflow-hidden shadow-2xl border border-white/10">
+                    <iframe 
+                        class="w-full aspect-video rounded-xl" 
+                        src="https://www.loom.com/embed/16f179b6e27c4c72bb34b70d26d8a293" 
+                        frameborder="0" 
+                        webkitallowfullscreen 
+                        mozallowfullscreen 
+                        allowfullscreen
+                        title="Climatovate Demo Video"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screenshots Carousel -->
+        <section class="py-12 overflow-hidden">
+            <h3 class="text-2xl md:text-3xl font-bold text-center mb-8">See Climatovate in Action</h3>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <!-- Screenshot 1: Login Screen -->
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/login.svg" alt="Climatovate Login Screen" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <!-- Screenshot 2: Dashboard -->
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/dashboard.svg" alt="Climatovate Dashboard" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <!-- Screenshot 3: Flood Risk Map -->
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/flood-map.svg" alt="Flood Risk Heat Map" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <!-- Screenshot 4: Mobile View -->
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/mobile.svg" alt="Mobile App View" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/login.svg" alt="Climatovate Login Screen" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/dashboard.svg" alt="Climatovate Dashboard" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/flood-map.svg" alt="Flood Risk Heat Map" class="w-full" loading="lazy">
+                    </div>
+                    
+                    <div class="screenshot-card">
+                        <div class="device-frame">
+                            <div class="device-dots">
+                                <div class="device-dot bg-red-500"></div>
+                                <div class="device-dot bg-yellow-500"></div>
+                                <div class="device-dot bg-green-500"></div>
+                            </div>
+                        </div>
+                        <img src="assets/screenshots/mobile.svg" alt="Mobile App View" class="w-full" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+div></div>
+   
+     <!-- Waitlist Section -->
+        <section class="container mx-auto px-4 py-12" id="waitlist">
+            <div class="max-w-2xl mx-auto">
+                <h3 class="text-2xl md:text-3xl font-bold text-center mb-4">Join the Beta Waitlist</h3>
+                <p class="text-gray-400 text-center mb-8">Be among the first to access AI-powered climate intelligence</p>
+                
+                <div class="typeform-container">
+                    <div 
+                        data-tf-widget="wBuzGhbN" 
+                        data-tf-opacity="100" 
+                        data-tf-inline-on-mobile 
+                        data-tf-iframe-props="title=Climatovate Beta Waitlist" 
+                        data-tf-transitive-search-params 
+                        data-tf-medium="snippet" 
+                        style="width:100%;height:600px;">
+                    </div>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="text-center mt-8">
+                    <a href="#waitlist" class="gradient-btn inline-block px-10 py-4 rounded-full text-lg font-semibold text-white shadow-lg">
+                        Claim Your Beta Spot
+                    </a>
+                </div>
+                
+                <!-- Social Proof Counter -->
+                <div class="text-center mt-6">
+                    <p class="text-gray-400 flex items-center justify-center gap-2">
+                        <span class="inline-flex items-center">
+                            <svg class="w-5 h-5 text-green-400 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-white font-semibold">183</span>
+                        </span>
+                        farmers & agencies already joined
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features Section -->
+        <section class="container mx-auto px-4 py-16">
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="text-center p-6 rounded-xl bg-white/5 border border-white/10">
+                    <div class="text-4xl mb-4">🌊</div>
+                    <h4 class="text-xl font-semibold mb-2">Flood Prediction</h4>
+                    <p class="text-gray-400">AI-powered flood risk alerts using NiMet data</p>
+                </div>
+                <div class="text-center p-6 rounded-xl bg-white/5 border border-white/10">
+                    <div class="text-4xl mb-4">♻️</div>
+                    <h4 class="text-xl font-semibold mb-2">Waste to Profit</h4>
+                    <p class="text-gray-400">Turn agricultural waste into revenue streams</p>
+                </div>
+                <div class="text-center p-6 rounded-xl bg-white/5 border border-white/10">
+                    <div class="text-4xl mb-4">📱</div>
+                    <h4 class="text-xl font-semibold mb-2">Mobile First</h4>
+                    <p class="text-gray-400">Access insights anywhere, even offline</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="container mx-auto px-4 py-8 border-t border-white/10">
+            <div class="text-center text-gray-500">
+                <p>&copy; 2025 Climatovate. Building climate resilience for African agriculture.</p>
+            </div>
+        </footer>
+    </main>
+    
+    <!-- Particles.js Config -->
+    <script>
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 60, density: { enable: true, value_area: 800 } },
+                color: { value: ['#14b8a6', '#3b82f6', '#06b6d4'] },
+                shape: { type: 'circle' },
+                opacity: { value: 0.3, random: true },
+                size: { value: 3, random: true },
+                line_linked: {
+                    enable: true,
+                    distance: 150,
+                    color: '#14b8a6',
+                    opacity: 0.15,
+                    width: 1
+                },
+                move: {
+                    enable: true,
+                    speed: 1,
+                    direction: 'none',
+                    random: true,
+                    straight: false,
+                    out_mode: 'out'
+                }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: {
+                    onhover: { enable: true, mode: 'grab' },
+                    onclick: { enable: true, mode: 'push' },
+                    resize: true
+                },
+                modes: {
+                    grab: { distance: 140, line_linked: { opacity: 0.4 } },
+                    push: { particles_nb: 3 }
+                }
+            },
+            retina_detect: true
+        });
+    </script>
+</body>
+</html>
